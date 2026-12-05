@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_from_truth_version": "00620004",
+  "generated_from_truth_version": "00620014",
   "entities": {
     "七七香": {
       "canonical_game_name": "七七香",
@@ -343,7 +343,8 @@
       "canonical_game_name": "布武機",
       "real_name": "蠻出井 布武機",
       "base_ids": [
-        1302
+        1302,
+        1401
       ],
       "profile_unit_id": 130201
     },
@@ -4160,6 +4161,16 @@
       }
     ],
     "布武機的聲音": [
+      {
+        "entity": "布武機",
+        "allowed_base_ids": [
+          1302,
+          1401
+        ],
+        "allow_null_unit_id": true
+      }
+    ],
+    "布武機（夏日）": [
       {
         "entity": "布武機",
         "allowed_base_ids": [
