@@ -2481,7 +2481,7 @@ const QuestMapModule = {
         const pcpShortcutHtml = `
             <div class="story-item" id="story-item-raid-pre-entry" onclick="QuestMapModule.openPhantomDragonSection('終末幻境 ─幻龍爭霸戰─（Boss 戰前）')" style="border: 1px solid rgba(232, 56, 117, 0.25); background: linear-gradient(135deg, rgba(255, 245, 250, 0.9), rgba(255, 255, 255, 0.95));">
                 <div class="story-item-thumb">
-                    <img src="still/story/140300101.webp" alt="終末幻境 ─幻龍爭霸戰─（Boss 戰前）" class="story-thumb-img" style="width:100%;height:100%;object-fit:cover;" loading="lazy">
+                    <img src="icon/story/9100301.webp" alt="終末幻境 ─幻龍爭霸戰─（Boss 戰前）" class="story-thumb-img" style="width:100%;height:100%;object-fit:cover;" loading="lazy">
                 </div>
                 <div class="story-item-content">
                     <div class="story-item-ch" style="color: #e83875; font-weight: 700;">⚔️ 終末幻境 ─幻龍爭霸戰─</div>
@@ -2505,7 +2505,7 @@ const QuestMapModule = {
             </div>
             <div class="story-item" id="story-item-raid-post-entry" onclick="QuestMapModule.openPhantomDragonSection('終末幻境 ─幻龍爭霸戰─（Boss 戰後）')" style="border: 1px solid rgba(232, 56, 117, 0.25); background: linear-gradient(135deg, rgba(255, 245, 250, 0.9), rgba(255, 255, 255, 0.95));">
                 <div class="story-item-thumb">
-                    <img src="still/story/140300101.webp" alt="終末幻境 ─幻龍爭霸戰─（Boss 戰後）" class="story-thumb-img" style="width:100%;height:100%;object-fit:cover;" loading="lazy">
+                    <img src="icon/story/9100326.webp" alt="終末幻境 ─幻龍爭霸戰─（Boss 戰後）" class="story-thumb-img" style="width:100%;height:100%;object-fit:cover;" loading="lazy">
                 </div>
                 <div class="story-item-content">
                     <div class="story-item-ch" style="color: #e83875; font-weight: 700;">⚔️ 終末幻境 ─幻龍爭霸戰─</div>
