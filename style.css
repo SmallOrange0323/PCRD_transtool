@@ -5144,3 +5144,305 @@ body {
     padding: 46px 0;
     font-size: 0.95rem;
 }
+
+
+/* === 官方小漫畫分頁 === */
+.comic-page {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.comic-toolbar {
+    padding: 18px 20px;
+    border-radius: 16px;
+}
+
+.comic-toolbar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.comic-title {
+    margin: 0;
+    font-size: 1.25rem;
+    color: var(--text-primary);
+}
+
+.comic-subtitle {
+    margin: 4px 0 0;
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+}
+
+.comic-count-badge {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #c2255c;
+    background: rgba(232, 56, 117, 0.12);
+    padding: 4px 12px;
+    border-radius: 999px;
+}
+
+.comic-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.comic-input,
+.comic-select {
+    padding: 8px 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(232, 56, 117, 0.22);
+    background: rgba(255, 255, 255, 0.88);
+    color: var(--text-primary);
+    font-size: 0.9rem;
+    outline: none;
+}
+
+.comic-input {
+    flex: 1 1 220px;
+    min-width: 180px;
+}
+
+.comic-input:focus,
+.comic-select:focus {
+    border-color: #e83875;
+    box-shadow: 0 0 0 3px rgba(232, 56, 117, 0.14);
+}
+
+.comic-random-btn {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #ff7eb3, #ff758c);
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.comic-random-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(232, 56, 117, 0.28);
+}
+
+.comic-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    gap: 16px;
+}
+
+.comic-card {
+    padding: 10px;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.comic-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(232, 56, 117, 0.18);
+}
+
+.comic-card-thumb-wrap {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 10px;
+    overflow: hidden;
+    background: rgba(255, 245, 250, 0.8);
+}
+
+.comic-card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.comic-badge-preloaded {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: #fff;
+    background: rgba(232, 56, 117, 0.88);
+    padding: 2px 8px;
+    border-radius: 999px;
+}
+
+.comic-card-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+
+.comic-card-avatar {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.comic-card-text {
+    min-width: 0;
+    flex: 1;
+}
+
+.comic-card-name {
+    font-weight: 700;
+    font-size: 0.92rem;
+    color: var(--text-primary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.comic-card-guild {
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.comic-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    background: rgba(20, 12, 24, 0.76);
+    backdrop-filter: blur(6px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+}
+
+.comic-lightbox-dialog {
+    position: relative;
+    max-width: 580px;
+    width: 100%;
+    padding: 20px;
+    border-radius: 18px;
+    background: rgba(255, 250, 252, 0.96);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.comic-lightbox-close {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    border: none;
+    background: rgba(232, 56, 117, 0.12);
+    color: #c2255c;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    font-size: 1.25rem;
+    line-height: 1;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.comic-lightbox-stage {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.comic-lightbox-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.comic-lightbox-nav {
+    position: absolute;
+    top: 44%;
+    transform: translateY(-50%);
+    border: none;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.9);
+    color: #c2255c;
+    font-size: 1.5rem;
+    cursor: pointer;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.comic-lightbox-prev { left: 8px; }
+.comic-lightbox-next { right: 8px; }
+
+.comic-lightbox-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.comic-lightbox-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.comic-lightbox-name {
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--text-primary);
+}
+
+.comic-lightbox-sub {
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+}
+
+.comic-goto-btn {
+    padding: 7px 14px;
+    border: none;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #e83875, #ff6b9d);
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.comic-badge-preloaded-inline {
+    font-size: 0.8rem;
+    color: #c2255c;
+    background: rgba(232, 56, 117, 0.1);
+    padding: 4px 10px;
+    border-radius: 999px;
+}
+
+@media (max-width: 640px) {
+    .comic-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+    .comic-lightbox-dialog {
+        padding: 14px;
+    }
+}

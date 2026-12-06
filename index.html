@@ -12,7 +12,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
     
     <!-- 樣式表 -->
-    <link rel="stylesheet" href="style.css?v=7c349b92">
+    <link rel="stylesheet" href="style.css?v=c23f2dc6">
 
     <!-- 函式庫與全域版本 -->
     <script src="sql-wasm.js"></script>
@@ -42,6 +42,7 @@
             <button id="tab-map-btn" class="tab-btn active" onclick="switchTab('map')">劇情地圖</button>
             <button id="tab-characters-btn" class="tab-btn" onclick="switchTab('characters')">角色圖鑑</button>
             <button id="tab-speaker-btn" class="tab-btn" onclick="switchTab('speaker')">登場角色總覽</button>
+            <button id="tab-comics-btn" class="tab-btn" onclick="switchTab('comics')">官方小漫畫</button>
         </div>
         <div class="nav-right"></div>
     </nav>
@@ -53,6 +54,9 @@
 
         <!-- 分頁 2: 角色 -->
         <div id="characters-tab" class="tab-content"></div>
+
+        <!-- 分頁 4: 官方小漫畫 -->
+        <div id="comics-tab" class="tab-content"></div>
     </main>
 
     <!-- 角色詳情彈窗 -->
@@ -724,6 +728,7 @@ console.log("chapter-data.js loaded");
     <script src="auto-voice-controller.js?v=6c9d8acb"></script>
     <script src="story-data-service.js?v=ba6b1c0d"></script>
     <script src="pcp-view.js?v=ff7147b0"></script>
+    <script src="comic-view.js?v=6d68d50d"></script>
     <script src="map.js?v=0a852cdf"></script>
     <script src="reader-navigation.js?v=11d47eb5"></script>
 
@@ -777,6 +782,10 @@ console.log("chapter-data.js loaded");
                 } catch (err) {
                     container.textContent = '角色資料載入失敗，請重新整理後再試。';
                     console.error(err);
+                }
+            } else if (tabId === 'comics' && document.getElementById('comics-tab').innerHTML.trim() === '') {
+                if (window.ComicViewModule) {
+                    await ComicViewModule.render();
                 }
             }
         }
