@@ -53,7 +53,7 @@
                 }
             }
             const sorted = Array.from(counts.entries()).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'zh-Hant'));
-            const options = [{ value: 'ALL', label: `全部行會 (${comics.length})` }];
+            const options = [{ value: 'ALL', label: `全部公會 (${comics.length})` }];
             for (const [guild, cnt] of sorted) {
                 options.push({ value: guild, label: `${guild} (${cnt})` });
             }
@@ -126,7 +126,7 @@
                                 id="comic-search-input"
                                 type="search"
                                 class="comic-input"
-                                placeholder="搜尋角色名稱、行會或編號..."
+                                placeholder="搜尋角色名稱、公會或編號..."
                                 value="${escapeHtml(this.searchQuery)}"
                             />
                             <select id="comic-guild-select" class="comic-select">${optionsHtml}</select>
