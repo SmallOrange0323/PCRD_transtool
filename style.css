@@ -5258,7 +5258,7 @@ body {
 .comic-card-thumb-wrap {
     position: relative;
     width: 100%;
-    aspect-ratio: 3 / 2;
+    aspect-ratio: 682 / 512;
     border-radius: 10px;
     overflow: hidden;
     background: rgba(255, 245, 250, 0.8);
@@ -5334,7 +5334,7 @@ body {
 
 .comic-lightbox-dialog {
     position: relative;
-    max-width: 760px;
+    max-width: 722px;
     width: 100%;
     padding: 20px;
     border-radius: 18px;
@@ -5362,7 +5362,7 @@ body {
 
 .comic-lightbox-stage {
     width: 100%;
-    aspect-ratio: 3 / 2;
+    aspect-ratio: 682 / 512;
     border-radius: 12px;
     overflow: hidden;
     background: #fff;
