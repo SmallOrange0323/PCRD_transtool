@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_from_truth_version": "00620014",
+  "generated_from_truth_version": "00620024",
   "entities": {
     "七七香": {
       "canonical_game_name": "七七香",
@@ -640,7 +640,8 @@
       "canonical_game_name": "班比",
       "real_name": "班比",
       "base_ids": [
-        1223
+        1223,
+        1402
       ],
       "profile_unit_id": 122301
     },
@@ -6372,6 +6373,16 @@
       }
     ],
     "班比的聲音": [
+      {
+        "entity": "班比",
+        "allowed_base_ids": [
+          1223,
+          1402
+        ],
+        "allow_null_unit_id": true
+      }
+    ],
+    "班比（夏日）": [
       {
         "entity": "班比",
         "allowed_base_ids": [
