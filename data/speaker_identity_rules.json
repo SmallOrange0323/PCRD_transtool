@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_from_truth_version": "00620024",
+  "generated_from_truth_version": "00620027",
   "entities": {
     "七七香": {
       "canonical_game_name": "七七香",
@@ -303,6 +303,14 @@
         1371
       ],
       "profile_unit_id": 103001
+    },
+    "媞雅": {
+      "canonical_game_name": "媞雅",
+      "real_name": "媞雅",
+      "base_ids": [
+        1403
+      ],
+      "profile_unit_id": 140301
     },
     "安": {
       "canonical_game_name": "安",
@@ -3756,6 +3764,24 @@
           1160,
           1231,
           1310
+        ],
+        "allow_null_unit_id": true
+      }
+    ],
+    "媞雅": [
+      {
+        "entity": "媞雅",
+        "allowed_base_ids": [
+          1403
+        ],
+        "allow_null_unit_id": true
+      }
+    ],
+    "媞雅的聲音": [
+      {
+        "entity": "媞雅",
+        "allowed_base_ids": [
+          1403
         ],
         "allow_null_unit_id": true
       }
