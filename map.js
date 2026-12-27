@@ -2481,7 +2481,7 @@ const QuestMapModule = {
         const pcpShortcutHtml = `
             <div class="story-item" id="story-item-raid-pre-entry" onclick="QuestMapModule.openPhantomDragonSection('終末幻境 ─幻龍爭霸戰─（Boss 戰前）')" style="border: 1px solid rgba(232, 56, 117, 0.25); background: linear-gradient(135deg, rgba(255, 245, 250, 0.9), rgba(255, 255, 255, 0.95));">
                 <div class="story-item-thumb">
-                    <img src="icon/story/9100301.webp" alt="終末幻境 ─幻龍爭霸戰─（Boss 戰前）" class="story-thumb-img" style="width:100%;height:100%;object-fit:cover;" loading="lazy">
+                    <img src="icon/story/9000005.webp" alt="終末幻境 ─幻龍爭霸戰─（Boss 戰前）" class="story-thumb-img" style="width:100%;height:100%;object-fit:cover;" loading="lazy">
                 </div>
                 <div class="story-item-content">
                     <div class="story-item-ch" style="color: #e83875; font-weight: 700;">⚔️ 終末幻境 ─幻龍爭霸戰─</div>
@@ -2491,28 +2491,32 @@ const QuestMapModule = {
                     <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
                 </div>
             </div>
-            <div class="story-item" id="story-item-pcp-raid-entry" onclick="QuestMapModule.openPcpView()" style="border: 1.5px solid rgba(232, 56, 117, 0.55); background: linear-gradient(135deg, rgba(255, 224, 238, 0.92), rgba(255, 242, 248, 0.95));">
-                <div class="story-item-thumb">
-                    <img src="icon/story/9500001.webp" alt="Princess Connect Process" class="story-thumb-img" style="width:100%;height:100%;object-fit:cover;" loading="lazy">
+            <div class="story-item" id="story-item-pcp-raid-entry" onclick="QuestMapModule.openPcpView()" style="display: flex; flex-direction: column; align-items: stretch; gap: 8px; padding: 10px; border: 1.5px solid rgba(232, 56, 117, 0.55); background: linear-gradient(135deg, rgba(255, 224, 238, 0.92), rgba(255, 242, 248, 0.95));">
+                <div style="width: 100%; aspect-ratio: 4 / 1; border-radius: 8px; overflow: hidden; background: #1d1a3b;">
+                    <img src="icon/story/sre_00004_if_story.webp" alt="公主連結程序" class="story-thumb-img" style="width:100%;height:100%;object-fit:contain;display:block;" loading="lazy">
                 </div>
-                <div class="story-item-content">
-                    <div class="story-item-ch" style="color: #d81b60; font-weight: 800;">✨ Princess Connect Process</div>
-                    <div class="story-item-title" style="color: #9c2754;">公主選擇互動介面（102 位角色・207 話）</div>
-                </div>
-                <div class="story-item-arrow">
-                    <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
+                <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 4px;">
+                    <div class="story-item-content" style="min-width: 0;">
+                        <div class="story-item-ch" style="color: #d81b60; font-weight: 800;">✨ 公主連結程序</div>
+                        <div class="story-item-title" style="color: #9c2754;">選擇公主互動介面（102 位角色・207 話）</div>
+                    </div>
+                    <div class="story-item-arrow">
+                        <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
+                    </div>
                 </div>
             </div>
-            <div class="story-item" id="story-item-raid-post-entry" onclick="QuestMapModule.openPhantomDragonSection('終末幻境 ─幻龍爭霸戰─（Boss 戰後）')" style="border: 1px solid rgba(232, 56, 117, 0.25); background: linear-gradient(135deg, rgba(255, 245, 250, 0.9), rgba(255, 255, 255, 0.95));">
-                <div class="story-item-thumb">
-                    <img src="icon/story/9100326.webp" alt="終末幻境 ─幻龍爭霸戰─（Boss 戰後）" class="story-thumb-img" style="width:100%;height:100%;object-fit:cover;" loading="lazy">
+            <div class="story-item" id="story-item-raid-post-entry" onclick="QuestMapModule.openPhantomDragonSection('終末幻境 ─幻龍爭霸戰─（Boss 戰後）')" style="display: flex; flex-direction: column; align-items: stretch; gap: 8px; padding: 10px; border: 1px solid rgba(232, 56, 117, 0.25); background: linear-gradient(135deg, rgba(255, 245, 250, 0.9), rgba(255, 255, 255, 0.95));">
+                <div style="width: 100%; aspect-ratio: 4 / 1; border-radius: 8px; overflow: hidden; background: #1d1a3b;">
+                    <img src="icon/story/sre_00004.webp" alt="終末幻境 ─幻龍爭霸戰─（Boss 戰後）" class="story-thumb-img" style="width:100%;height:100%;object-fit:contain;display:block;" loading="lazy">
                 </div>
-                <div class="story-item-content">
-                    <div class="story-item-ch" style="color: #e83875; font-weight: 700;">⚔️ 終末幻境 ─幻龍爭霸戰─</div>
-                    <div class="story-item-title">Boss 戰後（恐懼消失之日・決戰尾聲 ${postCount} 話）</div>
-                </div>
-                <div class="story-item-arrow">
-                    <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
+                <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 4px;">
+                    <div class="story-item-content" style="min-width: 0;">
+                        <div class="story-item-ch" style="color: #e83875; font-weight: 700;">⚔️ 終末幻境 ─幻龍爭霸戰─</div>
+                        <div class="story-item-title">Boss 戰後（恐懼消失之日・決戰尾聲 ${postCount} 話）</div>
+                    </div>
+                    <div class="story-item-arrow">
+                        <svg viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/></svg>
+                    </div>
                 </div>
             </div>
         `;
