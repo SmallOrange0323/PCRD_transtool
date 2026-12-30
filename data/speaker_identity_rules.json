@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated_from_truth_version": "00620027",
+  "generated_from_truth_version": "00620030",
   "entities": {
     "七七香": {
       "canonical_game_name": "七七香",
@@ -629,7 +629,8 @@
       "canonical_game_name": "烏爾姆",
       "real_name": "撫瑠無",
       "base_ids": [
-        1278
+        1278,
+        1405
       ],
       "profile_unit_id": 127801
     },
@@ -6276,6 +6277,16 @@
       }
     ],
     "烏爾姆的聲音": [
+      {
+        "entity": "烏爾姆",
+        "allowed_base_ids": [
+          1278,
+          1405
+        ],
+        "allow_null_unit_id": true
+      }
+    ],
+    "烏爾姆（烈龍）": [
       {
         "entity": "烏爾姆",
         "allowed_base_ids": [
